@@ -1,0 +1,8 @@
+Video URL:
+https://anize23.github.io/player/?list=https://raw.githubusercontent.com/anize23/ac64d3a6f693df72/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://anize23.github.io/player/?list=https://raw.githubusercontent.com/anize23/ac64d3a6f693df72/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/1ac3bd233aa9c4c9d8f7f6babf65402a.ass
